@@ -1,0 +1,16 @@
+# IDE & OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies & logs
+node_modules/
+npm-debug.log*
+*.log
+
+# Environment secrets
+.env
+.env.*
